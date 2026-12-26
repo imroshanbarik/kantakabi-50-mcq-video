@@ -1,0 +1,10 @@
+audio/
+slides/
+__pycache__/
+master_audio.wav
+slides_concat.txt
+timeline.json
+qa_*.jpg
+index_repo.html
+questions_repo.js
+*.pyc
